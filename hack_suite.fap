@@ -1,0 +1,11 @@
+# hack_suite.fap manifest
+{
+  "appid": "hack_suite",
+  "version": "1.337",
+  "entry_point": "/ext/apps/hack_suite/hack_suite.js",
+  "permissions": [
+      "bluetooth_admin",
+      "usb_control",
+      "system_root"
+  ]
+}
